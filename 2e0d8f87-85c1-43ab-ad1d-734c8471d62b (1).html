@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife Pro | Transforma tu Cuerpo, Transforma tu Vida</title>
+    <meta name="description" content="Descubre FitLife Pro, la solución revolucionaria para perder peso de forma natural y sostenible. Únete a miles de personas que han transformado sus vidas.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#10B981",
+                        secondary: "#059669",
+                        accent: "#EC4899",
+                        dark: "#1F2937",
+                        light: "#F9FAFB"
+                    },
+                    fontFamily: {
+                        'display': ['Inter', 'system-ui', 'sans-serif'],
+                        'body': ['Inter', 'system-ui', 'sans-serif']
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'bounce-slow': 'bounce 2s infinite'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #10B981 0%, #059669 50%, #047857 100%);
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(16, 185, 129, 0.9) 0%, rgba(5, 150, 105, 0.9) 100%);
+        }
+        
+        .floating {
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .transform-3d {
+            transform: perspective(1000px) rotateX(5deg) rotateY(-5deg);
+        }
+    </style>
+</head>
+<body class="font-body bg-light text-dark">
+    <!-- Header -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center">
+                        <i class="fas fa-heartbeat text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold text-dark">FitLife<span class="text-primary">Pro</span></span>
+                </div>
+                
+                <div class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-dark hover:text-primary transition-colors duration-300 font-medium">Inicio</a>
+                    <a href="#beneficios" class="text-dark hover:text-primary transition-colors duration-300 font-medium">Beneficios</a>
+                    <a href="#testimonios" class="text-dark hover:text-primary transition-colors duration-300 font-medium">Testimonios</a>
+                    <a href="#producto" class="text-dark hover:text-primary transition-colors duration-300 font-medium">Producto</a>
+                    <a href="#contacto" class="text-dark hover:text-primary transition-colors duration-300 font-medium">Contacto</a>
+                </div>
+                
+                <button class="bg-primary text-white px-6 py-2 rounded-full font-semibold hover:bg-secondary transition-colors duration-300 transform hover:scale-105">
+                    Comenzar Ahora
+                </button>
+                
+                <button class="md:hidden text-dark">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <h1 class="text-5xl lg:text-6xl font-bold leading-tight">
+                        Transforma tu <span class="text-accent">Cuerpo</span>,<br>
+                        Transforma tu <span class="text-accent">Vida</span>
+                    </h1>
+                    <p class="text-xl text-gray-100 leading-relaxed">
+                        Descubre el poder de FitLife Pro. Nuestra fórmula revolucionaria combina ciencia avanzada y ingredientes naturales para ayudarte a alcanzar tus metas de pérdida de peso de forma segura y efectiva.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-accent text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-pink-600 transition-colors duration-300 transform hover:scale-105 shadow-lg">
+                            Comenzar Mi Transformación
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-white hover:text-primary transition-all duration-300">
+                            Ver Testimonios
+                        </button>
+                    </div>
+                    <div class="flex items-center space-x-4 text-sm text-gray-200">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-accent"></i>
+                            <span>100% Natural</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-check-circle text-accent"></i>
+                            <span>Resultados Garantizados</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="floating transform-3d">
+                        <img 
+                            src="https://picsum.photos/600/500?random=1" 
+                            alt="Persona feliz después de lograr sus metas de pérdida de peso" 
+                            class="rounded-2xl shadow-2xl"
+                            loading="lazy"
+                        />
+                    </div>
+                    <div class="absolute -top-4 -right-4 bg-accent text-white px-4 py-2 rounded-full font-bold shadow-lg">
+                        -15kg en 3 meses
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="beneficios" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dark mb-4">¿Por Qué Elegir FitLife Pro?</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Nuestro enfoque único combina tecnología avanzada con ingredientes 100% naturales para ofrecerte resultados extraordinarios.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-light p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-bolt text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-dark mb-4">Metabolismo Acelerado</h3>
+                <p class="text-gray-600">
+                    Activa tu metabolismo naturalmente y quema calorías incluso en reposo. Nuestra fórmula patentada aumenta tu tasa metabólica en un 23%.
+                </p>
+            </div>
+            
+            <div class="bg-light p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                <div class="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-apple-alt text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-dark mb-4">Control del Apetito</h3>
+                <p class="text-gray-600">
+                    Reduce los antojos y controla tu apetito de forma natural. Disfruta de comidas satisfactorias sin sentir hambre constante.
+                </p>
+            </div>
+            
+            <div class="bg-light p-8 rounded-2xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
+                    <div class="w-16 h-16 bg-secondary rounded-full flex items-center justify-center mb-6">
+                    <i class="fas fa-heart text-white text-2xl"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-dark mb-4">Energía Natural</h3>
+                <p class="text-gray-600">
+                    Obtén energía sostenida durante todo el día sin los efectos secundarios de la cafeína. Perfecto para tu rutina de ejercicios.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="gradient-bg text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold">15,000+</div>
+                    <div class="text-gray-200">Clientes Satisfechos</div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold">-45kg</div>
+                    <div class="text-gray-200">Pérdida Promedio</div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold">98%</div>
+                    <div class="text-gray-200">Tasa de Éxito</div>
+                </div>
+                <div class="space-y-2">
+                    <div class="text-4xl font-bold">30</div>
+                    <div class="text-gray-200">Días Garantía</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonios" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dark mb-4">Historias de Éxito Real</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                Descubre cómo FitLife Pro ha transformado la vida de personas como tú.
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <div class="flex items-center mb-6">
+                    <img 
+                        src="https://picsum.photos/100?random=2" 
+                        alt="María González - Transformación exitosa" 
+                        class="w-16 h-16 rounded-full mr-4"
+                        loading="lazy"
+                    />
+                    <div>
+                        <h4 class="font-bold text-lg">María González</h4>
+                        <p class="text-primary">-18kg en 4 meses</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 italic">
+                    "FitLife Pro cambió mi vida completamente. Después de años de intentar diferentes dietas, finalmente encontré una solución que funciona. ¡Recomiendo este producto a todos!"
+                </p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <div class="flex items-center mb-6">
+                    <img 
+                        src="https://picsum.photos/100?random=3" 
+                        alt="Carlos Rodríguez - Transformación exitosa" 
+                        class="w-16 h-16 rounded-full mr-4"
+                        loading="lazy"
+                    />
+                    <div>
+                        <h4 class="font-bold text-lg">Carlos Rodríguez</h4>
+                        <p class="text-primary">-25kg en 5 meses</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 italic">
+                    "Increíble producto. No solo perdí peso, sino que gané energía y confianza. El control del apetito fue un cambio total para mí."
+                </p>
+            </div>
+            
+            <div class="bg-white p-8 rounded-2xl shadow-lg">
+                <div class="flex items-center mb-6">
+                    <img 
+                        src="https://picsum.photos/100?random=4" 
+                        alt="Ana Martínez - Transformación exitosa" 
+                        class="w-16 h-16 rounded-full mr-4"
+                        loading="lazy"
+                    />
+                    <div>
+                        <h4 class="font-bold text-lg">Ana Martínez</h4>
+                        <p class="text-primary">-12kg en 3 meses</p>
+                    </div>
+                </div>
+                <p class="text-gray-600 italic">
+                    "Después del embarazo, necesitaba ayuda para recuperar mi figura. FitLife Pro me dio los resultados que buscaba sin efectos secundarios."
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section id="producto" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="relative">
+                    <div class="floating">
+                        <img 
+                            src="https://picsum.photos/500/400?random=5" 
+                            alt="FitLife Pro - Producto revolucionario para pérdida de peso" 
+                            class="rounded-2xl shadow-2xl"
+                            loading="lazy"
+                        />
+                    </div>
+                    <div class="absolute -bottom-4 -left-4 bg-primary text-white px-6 py-3 rounded-full font-bold shadow-lg">
+                        ¡Nueva Fórmula!
+                    </div>
+                </div>
+                
+                <div class="space-y-6">
+                    <h2 class="text-4xl font-bold text-dark">FitLife Pro Advanced</h2>
+                    <p class="text-xl text-gray-600">
+                        Nuestra fórmula mejorada combina los últimos avances científicos con ingredientes 100% naturales para ofrecerte resultados aún más rápidos y efectivos.
+                    </p>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check text-primary text-lg"></i>
+                            <span>Fórmula patentada con extractos naturales</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check text-primary text-lg"></i>
+                            <span>Sin efectos secundarios</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check text-primary text-lg"></i>
+                            <span>Resultados visibles en 30 días</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check text-primary text-lg"></i>
+                            <span>Garantía de devolución de 30 días</span>
+                        </div>
+                    </div>
+                    
+                    <div class="flex items-center space-x-4">
+                        <div class="text-3xl font-bold text-primary">$49.99</span>
+                        <div class="text-lg text-gray-500 line-through">$79.99</div>
+                        <div class="bg-accent text-white px-3 py-1 rounded-full text-sm font-bold">
+                        37% OFF
+                    </div>
+                </div>
+                
+                <button class="bg-primary text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-secondary transition-colors duration-300 transform hover:scale-105 shadow-lg w-full">
+                    Ordenar Ahora - Oferta Especial
+                </button>
+                
+                <p class="text-sm text-gray-500 text-center">
+                    *Envío gratuito + Guía de nutrición incluida
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-dark mb-4">Preguntas Frecuentes</h2>
+            </div>
+            
+            <div class="max-w-3xl mx-auto space-y-6">
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-bold text-dark mb-3">¿Cuánto tiempo toma ver resultados?</h3>
+                    <p class="text-gray-600">
+                        La mayoría de nuestros clientes reportan cambios visibles en las primeras 2-3 semanas. Los resultados óptimos se alcanzan después de 3 meses de uso consistente.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-bold text-dark mb-3">¿Es seguro para todos?</h3>
+                    <p class="text-gray-600">
+                        FitLife Pro está formulado con ingredientes 100% naturales y es seguro para la mayoría de las personas. Sin embargo, recomendamos consultar con tu médico si estás embarazada, en período de lactancia o tienes condiciones médicas preexistentes.
+                    </p>
+                </div>
+                
+                <div class="bg-white p-6 rounded-2xl shadow-lg">
+                    <h3 class="text-xl font-bold text-dark mb-3">¿Cómo debo tomar el producto?</h3>
+                    <p class="text-gray-600">
+                        Toma 2 cápsulas al día con un vaso grande de agua, preferiblemente 30 minutos antes del desayuno y la cena.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="gradient-bg text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">¿Listo para Tu Transformación?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Únete a miles de personas que han transformado sus vidas con FitLife Pro. ¡No esperes más para ser la mejor versión de ti mismo!
+            </p>
+            <button class="bg-accent text-white px-12 py-4 rounded-full font-bold text-lg hover:bg-pink-600 transition-colors duration-300 transform hover:scale-105 shadow-lg">
+                Comenzar Mi Viaje Hoy
+            </button>
+            <p class="text-gray-200 mt-4 text-sm">
+                *Oferta especial por tiempo limitado - Garantía de 30 días
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacto" class="bg-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="w-8 h-8 bg-primary rounded-full flex items-center justify-center">
+                            <i class="fas fa-heartbeat text-white"></i>
+                        </div>
+                        <span class="text-xl font-bold">FitLife<span class="text-primary">Pro</span></span>
+                    </div>
+                    <p class="text-gray-400">
+                        Transformando vidas a través de soluciones naturales y efectivas para la pérdida de peso.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-primary transition-colors duration-300">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <h3 class="font-bold text-lg">Enlaces Rápidos</h3>
+                    <div class="space-y-2">
+                        <a href="#inicio" class="text-gray-400 hover:text-primary transition-colors duration-300 block">
+                            Inicio
+                        </a>
+                        <a href="#beneficios" class="text-gray-400 hover:text-primary transition-colors duration-300 block">
+                            Beneficios
+                        </a>
+                        <a href="#testimonios" class="text-gray-400 hover:text-primary transition-colors duration-300 block">
+                            Testimonios
+                        </a>
+                        <a href="#producto" class="text-gray-400 hover:text-primary transition-colors duration-300 block">
+                            Producto
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <h3 class="font-bold text-lg">Contacto</h3>
+                    <div class="space-y-2 text-gray-400">
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-phone"></i>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="flex items-center space-x-2">
+                            <i class="fas fa-envelope"></i>
+                            <span>info@fitlifepro.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4">
+                    <h3 class="font-bold text-lg">Newsletter</h3>
+                    <p class="text-gray-400">
+                        Suscríbete para recibir consejos y ofertas exclusivas.
+                    </p>
+                    <div class="flex">
+                        <input type="email" placeholder="Tu email" class="bg-gray-800 text-white px-4 py-2 rounded-l-lg w-full focus:outline-none focus:ring-2 focus:ring-primary">
+                        <button class="bg-primary text-white px-4 py-2 rounded-r-lg hover:bg-secondary transition-colors duration-300">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 FitLife Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Navigation handling
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scrolling for anchor links
+            const anchorLinks = document.querySelectorAll('a[href^="#"]');
+            
+            anchorLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Add hover effects to all interactive elements
+            const interactiveElements = document.querySelectorAll('button, a');
+            
+            interactiveElements.forEach(element => {
+                element.addEventListener('mouseenter', function() {
+                    this.style.transition = 'all 0.3s ease';
+                });
+                
+                element.addEventListener('mouseleave', function() {
+                    this.style.transition = 'all 0.3s ease';
+                });
+            });
+            
+            // Form submission handling
+            const newsletterForm = document.querySelector('footer form');
+            if (newsletterForm) {
+                newsletterForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    const email = this.querySelector('input[type="email"]').value;
+                    alert("¡Gracias por suscribirte! Te hemos enviado un email de confirmación.");
+                    this.reset();
+                });
+            }
+        });
+        
+        // Product data
+        const testimonials = [
+            {
+                "name": "María González",
+                "weightLoss": "-18kg en 4 meses",
+                "image": "https://picsum.photos/100?random=2",
+                "testimonial": "FitLife Pro cambió mi vida completamente. Después de años de intentar diferentes dietas, finalmente encontré una solución que funciona. ¡Recomiendo este producto a todos!"
+            },
+            {
+                "name": "Carlos Rodríguez",
+                "weightLoss": "-25kg en 5 meses",
+                "image": "https://picsum.photos/100?random=3",
+                "testimonial": "Increíble producto. No solo perdí peso, sino que gané energía y confianza. El control del apetito fue un cambio total para mí."
+            },
+            {
+                "name": "Ana Martínez",
+                "weightLoss": "-12kg en 3 meses",
+                "image": "https://picsum.photos/100?random=4",
+                "testimonial": "Después del embarazo, necesitaba ayuda para recuperar mi figura. FitLife Pro me dio los resultados que buscaba sin efectos secundarios."
+            }
+        ];
+        
+        const benefits = [
+            {
+                "icon": "bolt",
+                "title": "Metabolismo Acelerado",
+                "description": "Activa tu metabolismo naturalmente y quema calorías incluso en reposo. Nuestra fórmula patentada aumenta tu tasa metabólica en un 23%."
+            },
+            {
+                "icon": "apple-alt",
+                "title": "Control del Apetito",
+                "description": "Reduce los antojos y controla tu apetito de forma natural. Disfruta de comidas satisfactorias sin sentir hambre constante."
+            },
+            {
+                "icon": "heart",
+                "title": "Energía Natural",
+                "description": "Obtén energía sostenida durante todo el día sin los efectos secundarios de la cafeína. Perfecto para tu rutina de ejercicios."
+            }
+        ];
+    </script>
+</body>
+</html>
